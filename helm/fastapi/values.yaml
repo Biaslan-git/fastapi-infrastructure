@@ -1,4 +1,4 @@
-replicaCount: 2
+replicaCount: 3
 
 image:
   repository: ghcr.io/biaslan-git/fastapi-devops
@@ -13,7 +13,7 @@ service:
 
 environment: production
 
-appVersion: "1.0.0"
+appVersion: "3.0.0"
 
 resources:
   requests:
