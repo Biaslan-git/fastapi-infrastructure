@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: fastapi-config
+  namespace: {{ .Release.Namespace }}
+
+data:
+  ENVIRONMENT: {{ .Values.environment | quote }}
+  APP_VERSION: {{ .Values.appVersion | quote }}
+  COMMIT_SHA: {{ .Values.image.tag | trimPrefix "sha-" | quote }}
+  
