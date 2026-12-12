@@ -2,7 +2,7 @@ replicaCount: 3
 
 image:
   repository: ghcr.io/biaslan-git/fastapi-devops
-  tag: "sha-3895746"
+  tag: "sha-b122416"
   pullPolicy: IfNotPresent
 
 containerPort: 8000
